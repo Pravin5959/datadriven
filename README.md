@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Losing Altitude](./practice/sql/losing-altitude) | SQL | Hard | 2026-12-27 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-12-27 |
 | [Model Behavior](./practice/sql/model-behavior) | SQL | Medium | 2026-12-27 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-12-26 |
