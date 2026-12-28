@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-23 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-12-22 |
 | [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-12-22 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-12-21 |
