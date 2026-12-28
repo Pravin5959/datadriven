@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-20 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Easy | 2026-12-20 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Hard | 2026-12-20 |
 | [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-12-20 |
