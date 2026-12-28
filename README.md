@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-12-28 |
 | [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-12-28 |
 | [A History of Alarm](./practice/sql/a-history-of-alarm) | SQL | Hard | 2026-12-28 |
 | [Losing Altitude](./practice/sql/losing-altitude) | SQL | Hard | 2026-12-27 |
