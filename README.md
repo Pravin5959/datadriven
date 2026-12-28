@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-12-19 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-18 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-12-16 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-13 |
