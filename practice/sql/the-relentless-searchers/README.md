@@ -1,0 +1,18 @@
+# The Relentless Searchers
+
+*Even obsession needs a tiebreaker*
+
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_relentless_searchers)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-20 |
+| Accepted | on the first submission |
+| Time | 6 min |
+| Hints | none |
+| Query complexity | O(n log n), optimal |
+| Concepts | Basic Types, Type Casting, Counting, Grouping, Row Limiting, Sorting Results, Row Numbering, Query Basics, Window Deduplication |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
