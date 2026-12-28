@@ -1,2 +1,17 @@
-# datadriven
-Scored data engineering practice from datadriven.io
+# pravin_yadav_5959's data engineering practice
+
+Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+
+<!-- datadriven:index:start -->
+
+## Practice
+
+| Problem | Domain | Difficulty | Solved |
+|---|---|---|---|
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-13 |
+
+<!-- datadriven:index:end -->
+
+---
+
+Synced by [DataDriven](https://datadriven.io). Solve a problem there and it lands here.
