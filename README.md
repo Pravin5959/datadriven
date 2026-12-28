@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-12-20 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-20 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-12-19 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-18 |
