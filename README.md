@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-21 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-12-20 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-20 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Easy | 2026-12-20 |
