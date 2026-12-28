@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Model Behavior](./practice/sql/model-behavior) | SQL | Medium | 2026-12-27 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-12-26 |
 | [The Usual Damage](./practice/sql/the-usual-damage) | SQL | Hard | 2026-12-26 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-12-25 |
