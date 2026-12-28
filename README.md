@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-12-25 |
 | [Sold on Sight](./practice/sql/sold-on-sight) | SQL | Hard | 2026-12-24 |
 | [When the Weather Turns](./practice/sql/when-the-weather-turns) | SQL | Hard | 2026-12-24 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-23 |
