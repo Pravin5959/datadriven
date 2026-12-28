@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-12-22 |
 | [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-12-22 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-12-21 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-21 |
