@@ -7,6 +7,6 @@ SELECT b.svc_name,
             ELSE 'on_target'
        END AS budget_flag
 FROM cloud_costs b
-CROSS JOIN cost_allocs c
+INNER JOIN cost_allocs c
 WHERE b.svc_name = c.svc_name
 AND b.region = c.region
