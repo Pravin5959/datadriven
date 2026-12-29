@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Lost in the Shuffle](./practice/python/lost-in-the-shuffle) | Python | Medium | 2026-12-29 |
 | [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-12-29 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-29 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-28 |
