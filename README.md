@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-29 |
 | [Feast or Famine](./practice/sql/feast-or-famine) | SQL | Hard | 2026-12-29 |
 | [Lost in the Shuffle](./practice/python/lost-in-the-shuffle) | Python | Medium | 2026-12-29 |
 | [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-12-29 |
