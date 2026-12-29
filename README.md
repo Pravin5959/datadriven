@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Steady State](./practice/python/steady-state) | Python | Medium | 2026-12-29 |
 | [There and Back](./practice/python/there-and-back) | Python | Medium | 2026-12-29 |
 | [As If Nothing Happened](./practice/python/as-if-nothing-happened) | Python | Medium | 2026-12-29 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-12-29 |
