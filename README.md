@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-12-29 |
 | [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-12-29 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-29 |
 | [Feast or Famine](./practice/sql/feast-or-famine) | SQL | Hard | 2026-12-29 |
