@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-29 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-28 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-28 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-28 |
