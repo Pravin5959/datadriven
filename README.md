@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Weight of the Cloud](./practice/sql/the-weight-of-the-cloud) | SQL | Hard | 2026-12-30 |
 | [Under All That Wrapping](./practice/python/under-all-that-wrapping) | Python | Medium | 2026-12-30 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-12-30 |
 | [The Long Version](./practice/python/the-long-version) | Python | Medium | 2026-12-29 |
