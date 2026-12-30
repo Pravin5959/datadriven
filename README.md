@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Left On](./practice/sql/left-on) | SQL | Hard | 2026-12-30 |
 | [The Long Version](./practice/python/the-long-version) | Python | Medium | 2026-12-29 |
 | [Steady State](./practice/python/steady-state) | Python | Medium | 2026-12-29 |
 | [There and Back](./practice/python/there-and-back) | Python | Medium | 2026-12-29 |
