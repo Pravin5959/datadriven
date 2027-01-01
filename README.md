@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Letter Kin](./practice/python/the-letter-kin) | Python | Medium | 2027-01-01 |
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2027-01-01 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2027-01-01 |
 | [Familiar Figures](./practice/python/familiar-figures) | Python | Medium | 2026-12-31 |
