@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2027-01-01 |
 | [Familiar Figures](./practice/python/familiar-figures) | Python | Medium | 2026-12-31 |
 | [The New Arrival](./practice/sql/the-new-arrival) | SQL | Hard | 2026-12-31 |
 | [The Weight of the Cloud](./practice/sql/the-weight-of-the-cloud) | SQL | Hard | 2026-12-30 |
