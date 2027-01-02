@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_yadav_5959), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Place in Line](./practice/python/a-place-in-line) | Python | Medium | 2027-01-02 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2027-01-02 |
 | [The Letter Kin](./practice/python/the-letter-kin) | Python | Medium | 2027-01-01 |
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2027-01-01 |
